@@ -1,0 +1,10 @@
+Windows 评委 ：“：坦克大战_战术版_LYL.exe”鼠标双击直接启动  零依赖、单文件免安装
+ macOS 评委 ：Netlify 网页版备用直链，浏览器点击即玩，无需下载额外软件
+Python 开发者 / 极客(python环境拥有者）:tank_battle_lyl.py 源码  python tank_battle_lyl.py  纯标准库、无第三方库依赖 
+
+
+（PS1.游戏操作提示：
+1）html版坦克大战，中英输入法 都可以直接操作
+2）python版坦克大战，只支持英文输入法
+        2.游戏节奏；
+1）html版坦克大战更快，python版坦克大战更慢
